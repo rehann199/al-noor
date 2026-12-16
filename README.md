@@ -87,9 +87,9 @@ The SPA calls a Cloudflare Worker that validates input, checks the role, and que
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Status and Scope
+## Scope
 
-- This is a production application for one company; the screenshots come from a demo build on a generated, fictional dataset.
+- This is an application built for one company; the screenshots come from a demo build on a generated, fictional dataset.
 - No AI or machine learning is involved.
 - An earlier double-entry engine (invoices, GL, reports) exists in the codebase but is not routed in the current app.
 - Automated checks are an API smoke-test script and the import verifier; there are no UI tests.
